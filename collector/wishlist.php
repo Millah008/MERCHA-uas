@@ -617,11 +617,9 @@ soloist: [
 function isiPilihanTarget(tipe, selectTarget, pilihan = '') {
 const data = targetData[tipe] || [];
 
-selectTarget.innerHTML = '
-<option value="">
-    Pilih grup / idol
-</option>
-';
+selectTarget.innerHTML = `
+    <option value="">Pilih grup / idol</option>
+`;
 
 data.forEach(item => {
 const option = document.createElement('option');

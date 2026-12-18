@@ -216,7 +216,7 @@ FROM koleksi WHERE user_id = ? ORDER BY tanggal_ditambahkan DESC LIMIT 5", [$id]
         <div class="col-md-4">
             <div class="belift-card">
                 <img
-                    src=../assets/img/evan.jpeg"
+                    src="../assets/img/evan.jpeg"
                     alt="EVAN"
                     loading="lazy"
                 >
