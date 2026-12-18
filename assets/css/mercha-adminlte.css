@@ -1,0 +1,56 @@
+/* MERCHA theme layer for the official AdminLTE 4.10.1 layout */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+  --mercha: #d45d91;
+  --mercha-dark: #b84779;
+  --mercha-soft: #fbe8f0;
+  --mercha-border: #e7dfe5;
+  --mercha-page: #f1edf2;
+  --mercha-text: #45404a;
+}
+html, body { font-family: 'Poppins', sans-serif !important; color: var(--mercha-text); }
+body { background: var(--mercha-page) !important; }
+.app-wrapper { background: var(--mercha-page); }
+.app-header { background: #fff !important; border-bottom: 1px solid #e7e1e7; box-shadow: 0 1px 3px rgba(40,25,35,.04); }
+.app-header .nav-link { color: #5e5660; }
+.app-sidebar { background: #fff !important; border-right: 1px solid var(--mercha-border); box-shadow: 1px 0 5px rgba(50,30,45,.035) !important; }
+.sidebar-brand { background: #fff; border-bottom: 1px solid #eee8ed; }
+.sidebar-brand .brand-link { color: #403943 !important; text-decoration: none; }
+.brand-dot { color: var(--mercha); }
+.sidebar-wrapper { padding: 8px 10px 18px; }
+.sidebar-menu .nav-header { color: #a27d90 !important; font-size: .68rem; font-weight: 700; letter-spacing: 1px; padding: 17px 12px 7px; }
+.sidebar-menu .nav-link { color: #665d66 !important; border-radius: 7px; margin: 2px 0; padding: 9px 12px; font-size: .875rem; }
+.sidebar-menu .nav-link .nav-icon { color: #9c8995 !important; }
+.sidebar-menu .nav-link:hover { background: #faf3f6 !important; color: var(--mercha-dark) !important; }
+.sidebar-menu .nav-link.active { background: var(--mercha-soft) !important; color: var(--mercha-dark) !important; box-shadow: inset 3px 0 0 var(--mercha); font-weight: 600; }
+.sidebar-menu .nav-link.active .nav-icon { color: var(--mercha) !important; }
+.sidebar-footer-note { margin: 22px 10px 8px; padding: 12px; border-radius: 7px; background: #fbf0f5; color: #896477; font-size: .74rem; display: flex; flex-direction: column; gap: 3px; }
+.sidebar-footer-note small { color: #a48796; }
+.app-content { background: var(--mercha-page) !important; min-height: calc(100vh - 58px); }
+.app-content > .container-fluid { max-width: 1600px; }
+.content-card, .card, .stat-card, .feature-card { background: #fff; border: 1px solid #e4dce3; border-radius: 8px; box-shadow: 0 1px 3px rgba(40,25,35,.045); }
+.content-card { padding: 20px; }
+.stat-card, .feature-card { padding: 18px; }
+.welcome-title, .section-title { color: #48404a; }
+.btn-pink, .btn-mercha { background: var(--mercha) !important; border-color: var(--mercha) !important; color: #fff !important; border-radius: 6px; }
+.btn-pink:hover, .btn-mercha:hover { background: var(--mercha-dark) !important; border-color: var(--mercha-dark) !important; }
+.btn-outline-primary { --bs-btn-color: #3976b9; --bs-btn-border-color: #3976b9; }
+.form-control, .form-select { border-color: #d9d4da; border-radius: 6px; }
+.form-control:focus, .form-select:focus { border-color: #d982a8; box-shadow: 0 0 0 .18rem rgba(217,130,165,.16); }
+.form-label { font-weight: 600; font-size: .86rem; color: #5b515b; }
+.table { --bs-table-bg: #fff; --bs-table-striped-bg: #faf8fa; --bs-table-hover-bg: #f8f1f5; color: #403b43; border-color: #e1dce2; font-size: .9rem; }
+.table thead th { background: #fff; color: #343039; font-weight: 600; white-space: nowrap; border-bottom: 1px solid #dcd6dd; }
+.table td, .table th { padding: .72rem .8rem; vertical-align: middle; }
+.table-responsive { border-radius: 6px; }
+.modal-content { border: 1px solid #e7dce4; border-radius: 9px; box-shadow: 0 8px 25px rgba(35,20,30,.12); }
+.modal-header, .modal-footer { border-color: #eee5eb; }
+.alert { border-radius: 7px; }
+.app-footer { background: #fff; border-top: 1px solid #e5dfe5; color: #8a7d87; font-size: .78rem; padding: 12px 20px; }
+.login-page { background: linear-gradient(135deg, #f1edf2, #f8eaf1) !important; }
+.login-card { border: 1px solid #e7dce4; border-radius: 10px; box-shadow: 0 5px 20px rgba(75,40,60,.08) !important; }
+.belift-card, .artist-pick { border-radius: 8px !important; }
+@media (max-width: 767.98px) {
+  .app-content > .container-fluid { padding: 14px !important; }
+  .content-card { padding: 15px; }
+  .sidebar-footer-note { display: none; }
+}
