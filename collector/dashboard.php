@@ -288,7 +288,7 @@ FROM koleksi WHERE user_id = ? ORDER BY tanggal_ditambahkan DESC LIMIT 5", [$id]
                 </div>
             </main>
             <footer class="app-footer">
-                <strong>MERCHA.</strong> Merchandise Archive <span class="float-end d-none d-sm-inline">안녕하세요!</span>
+                <strong>MERCHA.</strong> Millah Merchandise Archive <span class="float-end d-none d-sm-inline">안녕하세요!</span>
             </footer>
         </div>
         <script src="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.16.0/browser/overlayscrollbars.browser.es6.min.js"></script>
