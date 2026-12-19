@@ -292,13 +292,13 @@ $status = $_GET['status'] ?? '';
 
                     <div class="row g-3 mb-4">
                         <div class="col-md-4">
-                            <a class="artist-pick <?= $artist === 'ENHYPEN' ? 'active' : '' ?>" href="koleksi.php?artist=ENHYPEN"><img src="https://d1pod9gflbwpzj.cloudfront.net/main/37d1ec54-613b-41c0-aaf2-b53ba6b1b594.jpg" alt="ENHYPEN"><strong>ENHYPEN</strong></a>
+                            <a class="artist-pick <?= $artist === 'ENHYPEN' ? 'active' : '' ?>" href="koleksi.php?artist=ENHYPEN"><img src="../assets/img/enhypen.jpeg" alt="ENHYPEN"><strong>ENHYPEN</strong></a>
                         </div>
                         <div class="col-md-4">
-                            <a class="artist-pick <?= $artist === 'ILLIT' ? 'active' : '' ?>" href="koleksi.php?artist=ILLIT"><img src="https://d1pod9gflbwpzj.cloudfront.net/main/289af2ca-d6e1-4ab0-9fcf-70413aa3e07a.jpg" alt="ILLIT"><strong>ILLIT</strong></a>
+                            <a class="artist-pick <?= $artist === 'ILLIT' ? 'active' : '' ?>" href="koleksi.php?artist=ILLIT"><img src="../assets/img/illit2.jpeg" alt="ILLIT"><strong>ILLIT</strong></a>
                         </div>
                         <div class="col-md-4">
-                            <a class="artist-pick <?= $artist === 'EVAN' ? 'active' : '' ?>" href="koleksi.php?artist=EVAN"><img src="https://d1pod9gflbwpzj.cloudfront.net/main/a552d38c-539b-4e0f-b4a8-6c2b7abc4f60.jpg" alt="EVAN"><strong>EVAN</strong></a>
+                            <a class="artist-pick <?= $artist === 'EVAN' ? 'active' : '' ?>" href="koleksi.php?artist=EVAN"><img src="../assets/img/evan.jpeg" alt="EVAN"><strong>EVAN</strong></a>
                         </div>
                     </div>
                     <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
